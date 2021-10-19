@@ -1,1 +1,1 @@
-Welcome to the Android-Kotlin-MVVM-Template wiki!
+[Gradle improvements](Gradle-improvements)
